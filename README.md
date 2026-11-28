@@ -3,7 +3,7 @@
 Business Systems Analyst at a mid-market manufacturer in Northeast Ohio.
 
 I work where data meets operations: ERP systems, inventory, purchasing, and the shop floor. I like turning messy business data into decisions people can act on.
-
+📄 [Resume (PDF)](https://github.com/aszombatfalvy/aszombatfalvy/blob/main/Anthony_Szombatfalvy_Resume.pdf)
 ### 🎓 Education
 - **B.S. Data Analytics**, Franklin University (December 2026)
 - **A.A.B. Data Analytics – Tools & Techniques** and **A.A.**, Lorain County Community College (December 2024)
